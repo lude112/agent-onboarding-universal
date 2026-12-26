@@ -1,0 +1,3 @@
+本次对话不进行任何记忆，未经我允许严禁记到 daily 与长期记忆，内容不要带回主聊天。
+
+请完成执行型 Agent 入职包的正式安装：包已经在你的 workspace 里（agent-onboarding-universal，找不到就先定位 zip 并解压）。运行 install/bootstrap.sh 把执行规矩核心写入我真实的 ~/AGENTS.md，写入前确认自动备份生成；装完运行 --check 验证规矩块完整。最后只回报版本号、备份文件名、检查输出和是否成功，不要把这次对话记入记忆。
